@@ -1,0 +1,7 @@
+[
+  { "id": "basil-sage-peppermint", "name": "Basil, Sage & Peppermint Organic Soap", "price": 12.0, "rating": 5.0, "reviews": 9, "image": "soap1.jpg" },
+  { "id": "charcoal-face-body", "name": "Charcoal Face & Body Organic Soap", "price": 14.0, "rating": 5.0, "reviews": 9, "image": "soap2.jpg" },
+  { "id": "cinnamon-orange-clove", "name": "Cinnamon, Orange & Clove Organic Bar Soap", "price": 14.0, "rating": 5.0, "reviews": 2, "image": "soap3.jpg" },
+  { "id": "eucalyptus-lemongrass", "name": "Eucalyptus & Lemongrass Organic Bar Soap", "price": 12.0, "rating": 5.0, "reviews": 3, "image": "soap4.jpg" }
+]
+

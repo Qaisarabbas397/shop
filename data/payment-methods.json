@@ -1,0 +1,35 @@
+[
+  {
+    "id": "jazzcash",
+    "name": "JazzCash",
+    "type": "mobile_wallet",
+    "description": "Pay securely with your JazzCash wallet",
+    "icon": "jazzcash-logo.png",
+    "supported": true,
+    "minAmount": 50,
+    "maxAmount": 50000,
+    "processingFee": 2.5
+  },
+  {
+    "id": "easypaisa",
+    "name": "EasyPaisa",
+    "type": "mobile_wallet", 
+    "description": "Quick and easy payment with EasyPaisa",
+    "icon": "easypaisa-logo.png",
+    "supported": true,
+    "minAmount": 50,
+    "maxAmount": 50000,
+    "processingFee": 2.5
+  },
+  {
+    "id": "cash_on_delivery",
+    "name": "Cash on Delivery",
+    "type": "cod",
+    "description": "Pay when your order arrives",
+    "icon": "cod-icon.png",
+    "supported": true,
+    "minAmount": 0,
+    "maxAmount": 10000,
+    "processingFee": 0
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "bar-soap", "title": "Organic Bar Soap", "image": "col1.jpg" },
+  { "id": "gift-sets", "title": "Gift Sets", "image": "col2.jpg" },
+  { "id": "accessories", "title": "Accessories", "image": "col3.jpg" },
+  { "id": "guest-soaps", "title": "Guest Soaps", "image": "col4.jpg" }
+]
+

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cityline-oct",
+    "title": "October - CityLine Night Market",
+    "date": "2025-10-10",
+    "location": "CityLine Plaza - Richardson, TX",
+    "time": "FRIDAY 6PM - 10PM",
+    "image": "1.jpg"
+  },
+  {
+    "id": "asc-fall-bazaar",
+    "title": "ASC's Fall Bazaar & Holiday Market",
+    "date": "2025-11-08",
+    "location": "Plano, TX",
+    "time": "9:30AM - 2PM",
+    "image": "event2.jpg"
+  },
+  {
+    "id": "cityline-nov",
+    "title": "November - CityLine Night Market",
+    "date": "2025-11-14",
+    "location": "CityLine Plaza - Richardson, TX",
+    "time": "6PM - 10PM",
+    "image": "event3.jpg"
+  }
+]
+
